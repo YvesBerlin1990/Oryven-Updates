@@ -2,7 +2,7 @@
 
 Öffentlicher Updatekanal für den privaten Windows-11-Browser Oryven. Updates und Versionshinweise funktionieren ohne GitHub-Konto; Quellcode und Meldearchiv bleiben privat.
 
-Dokumentationsstand: 22. November 2026 · Aktuell veröffentlicht: **Oryven 1.0.94** vom 22. November 2026.
+Dokumentationsstand: 1. Dezember 2026 · Aktuell veröffentlicht: **Oryven 1.0.94** vom 22. November 2026.
 
 ## Oryven 1.0.94 aktualisieren
 
@@ -47,9 +47,10 @@ Paketgröße, SHA-256, Version und eingebettete Dateien werden geprüft. Früher
 
 | Repository | Aufgabe | Zugriff |
 |---|---|---|
-| [Oryven](https://github.com/YvesBerlin1990/Oryven) | Quellcode, Tests, Buildwerkzeuge und maßgebliche Versionshinweise | Privat |
+| [Oryven](https://github.com/YvesBerlin1990/Oryven) | Quellcode, Tests, Buildwerkzeuge, privates Meldearchiv und maßgebliche Versionshinweise | Privat |
 | Oryven-Updates | Updatepakete, öffentlicher Feed, Changelog und Herkunftsnachweise | Öffentlich |
-| [Oryven-Feedback](https://github.com/YvesBerlin1990/Oryven-Feedback) | Fehler- und Wunschmeldungen sowie Bearbeitungsstand | Privat |
+
+Fehler- und Wunschmeldungen sowie ihr Bearbeitungsstand werden im privaten [Oryven-Meldearchiv](https://github.com/YvesBerlin1990/Oryven/tree/main/project/feedback) gepflegt. Das frühere Feedback-Repository ist nur noch ein schreibgeschütztes historisches Archiv.
 
 Dieses Repository enthält die öffentliche Dokumentation; fertige Dateien liegen als GitHub-Release-Assets vor. Es besitzt kein eigenes Buildsystem. Die integrierte Hilfe und der Meldedialog im Browser sind die Anlaufstellen für Bedienungsfragen und Fehler.
 
