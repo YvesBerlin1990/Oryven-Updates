@@ -28,6 +28,12 @@ Der Client 1.0.85 akzeptiert nur den früheren festen Dateinamen. Beide EXE-Date
 
 Die bewusst unsignierte Ausgabe braucht kein privates Codesignaturzertifikat. HTTPS und SHA-256 ersetzen keine unabhängige Herausgebersignatur. Windows-Sicherheitsrichtlinien werden nicht verändert.
 
+## Liveprüfung nach der Repository-Umstellung
+
+Am **1. Dezember 2026** wurden [Update-Manifest](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest/download/oryven-release.json), [Oryven-Update.exe](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest/download/Oryven-Update.exe) und [Oryven-Setup.exe](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest/download/Oryven-Setup.exe) ohne GitHub-Anmeldung öffentlich abgerufen. Beide EXE-Dateien wurden vollständig geladen und sind mit jeweils 140.376.083 Byte bytegleich; Größe und SHA-256 stimmen mit Manifest und Herkunftsnachweis überein. Der Legacy-Feed bleibt leer.
+
+Auch der echte veröffentlichte Vorgänger **1.0.93** wurde mit aktivierter automatischer Startprüfung und ausschließlich synthetischen geschützten Profildaten gegen die eingebaute öffentliche Standardquelle geprüft. Der vollständige interne Online-Übergang auf **1.0.94** einschließlich Download, Paketprüfung, Anwendung, Neustart und Startbestätigung bestand um **20:38:49 Uhr (Europe/Berlin)**. Alle 284 installierten Paketdateien entsprechen dem öffentlichen Updatepaket. Starter, Profilpfad und geschützte Testdaten bleiben erhalten. Die Prüfclients sind geschlossen und temporäre Prüfdateien bereinigt; persönliche Installationen und Profile wurden nicht verändert. Die Repository-Zusammenlegung hat weder den öffentlichen Kanal noch bestehende Releases, Tags oder Downloadadressen verändert.
+
 ## Zuständigkeiten und Herkunft
 
 [Oryven](https://github.com/YvesBerlin1990/Oryven) enthält privat Quellcode, Tests und die maßgeblichen Versionshinweise. Dieses öffentliche Repository stellt Updatepakete und Changelog bereit. Oryven liest seine Ansicht „Neu in Oryven“ aus den Texten dieser Releases. Das private [Meldearchiv mit Bearbeitungsstand](https://github.com/YvesBerlin1990/Oryven/tree/main/project/feedback) ist ebenfalls in Oryven integriert. Die Zusammenlegung verändert weder diesen öffentlichen Kanal noch bestehende Releases, Downloadadressen oder Versions-Tags.
