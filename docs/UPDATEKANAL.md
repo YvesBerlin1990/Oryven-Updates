@@ -1,10 +1,10 @@
 # Oryven – öffentlicher Updatekanal
 
-Dokumentationsstand: 11. Dezember 2026 · Aktuell veröffentlicht: 1.0.98 vom 11. Dezember 2026.
+Dokumentationsstand: 12. Dezember 2026 · Aktuell veröffentlicht: 1.0.100 vom 12. Dezember 2026.
 
-## Version 1.0.98
+## Version 1.0.100
 
-[Release und Changelog](https://github.com/YvesBerlin1990/Oryven-Updates/releases/tag/v1.0.98) · [Versionshinweise](1.0.98.de.md)
+[Release und Changelog](https://github.com/YvesBerlin1990/Oryven-Updates/releases/tag/v1.0.100) · [Versionshinweise](1.0.100.de.md)
 
 Nach der einmaligen Umstellung auf 1.0.85 gilt dauerhaft der interne Oryven-Updateweg. 1.0.86 und spätere Versionen werden in der bereits installierten Anwendung angeboten, heruntergeladen und nach Nutzerwahl angewandt. Ein neuer Erstinstaller oder ein erneuter Profilumzug gehört nicht dazu.
 
@@ -22,7 +22,7 @@ Unter **Einstellungen → Über Oryven → Nach Updates suchen** prüfen. „Ins
 | `Oryven-Setup.exe` | Bytegleicher Updater-Alias für den fest erwarteten Downloadnamen des Clients 1.0.85; kein Installer |
 | `oryven-release.json` | Updateversion, Dateinamen, Größe, SHA-256 und Changelog |
 | `releases.private.json` | Leerer alter Feed, damit Velopack-Clients keine ungeeigneten Pakete erhalten |
-| `source-1.0.98.json` | Tatsächlicher privater Quellcommit, Inhaltsfingerabdruck, Baukonfiguration und Paketprüfsummen |
+| `source-1.0.100.json` | Tatsächlicher privater Quellcommit, Inhaltsfingerabdruck, Baukonfiguration und Paketprüfsummen |
 
 Der Client 1.0.85 akzeptiert nur den früheren festen Dateinamen. Beide EXE-Dateien sind deshalb identisch; `PreferredFileName` lässt neue Clients direkt die Update-EXE beziehen. Es werden kein WebView2-Bootstrapper und kein Installationsassistent mitgeliefert. Ersteinrichtung, Reparatur und Profilumzug werden abgewiesen. Vorhandener Starter, Profile und Datenpfade bleiben erhalten.
 
@@ -34,7 +34,13 @@ Am **1. Dezember 2026** wurden [Update-Manifest](https://github.com/YvesBerlin19
 
 Auch der echte veröffentlichte Vorgänger **1.0.93** wurde mit aktivierter automatischer Startprüfung und ausschließlich synthetischen geschützten Profildaten gegen die eingebaute öffentliche Standardquelle geprüft. Der vollständige interne Online-Übergang auf **1.0.94** einschließlich Download, Paketprüfung, Anwendung, Neustart und Startbestätigung bestand um **20:38:49 Uhr (Europe/Berlin)**. Alle 284 installierten Paketdateien entsprechen dem öffentlichen Updatepaket. Starter, Profilpfad und geschützte Testdaten bleiben erhalten. Die Prüfclients sind geschlossen und temporäre Prüfdateien bereinigt; persönliche Installationen und Profile wurden nicht verändert. Die Repository-Zusammenlegung hat weder den öffentlichen Kanal noch bestehende Releases, Tags oder Downloadadressen verändert.
 
-## Abnahme 1.0.98
+## Abnahme 1.0.100
+
+Der Quelltag `v1.0.100` gehört zum privaten Quellcommit `225a827d6728c5d97aedff57f8037a406db3a516`. [Manuelle Release-CI](https://github.com/YvesBerlin1990/Oryven/actions/runs/48989198301), Herkunftsnachweis und veröffentlichte Asset-Prüfsummen verbinden die geprüfte Ausgabe mit diesem Stand. Die lokalen Prüfungen umfassen 734 C#-Tests, 864 native Browserprüfungen, 76 ROMEO-Prüfpunkte mit vier vollständigen Prozessneustarts sowie 36 Meldetool-Prüfpunkte mit den gepackten Bibliotheken. Interne Übergänge von den echten Vorgängern 1.0.85, 1.0.98 und 1.0.99 prüfen Profilerhalt, unveränderten Starter, Paketprüfung, Anwendung und Neustart.
+
+Der Helfer wird nicht mitgeliefert oder automatisch installiert. Die ausdrücklich bestätigte Installation lädt ausschließlich das unveränderte Originalpaket 2.0.52 mit ZIP-SHA-256 `1FF3AF15A766A06605DA2863BBCF0AC5825AE8C77E6C03293B2F499E5037D269` vom Anbieter. Die technische Grundprüfung nutzt ein isoliertes synthetisches Profil auf einem unsichtbaren Desktop. Eine Anmeldung und echte Adminabläufe auf geschützten Knuddels-Seiten sind damit nicht abgenommen. Automatische Chrome-Web-Store-Updates werden nicht versprochen.
+
+## Historische Abnahme 1.0.98
 
 Die gepackten Bibliotheken werden mit der nativen Browserabnahme einschließlich Updatesuche und Mehrprozess-Schließen sowie vollständigen synthetischen ROMEO-Prozessneustarts geprüft. Interne Übergänge von den echten Clients 1.0.85, 1.0.96 und 1.0.97 prüfen Paketprüfung, Neustart, unveränderten Starter und Profilpfad sowie geschützte Testdaten. Der Quelltag `v1.0.98` gehört zum privaten Quellcommit `142c0a0e5420e6894d49917892539e5b8c14d37d`. Der Herkunftsnachweis und die Asset-Prüfsummen verbinden das Paket mit diesem Stand. Persönliche Installationen und Profile werden nicht als Prüfmaterial verwendet.
 
