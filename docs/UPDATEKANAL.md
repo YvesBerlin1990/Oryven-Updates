@@ -14,11 +14,18 @@ Unter **Einstellungen → Über Oryven → Nach Updates suchen** prüfen. „Ins
 
 `oryven-release.json` enthält Version, Namen, Größe, SHA-256 und Changelog. Downloadadressen sind an die gelesene Version gebunden. Größe und Hash werden vor dem Austausch erneut geprüft. Das vollständige eingebettete Dateiverzeichnis wird validiert. Die vorhandene Dateitransaktion erhält die Rückfallversion bis zur passenden Startbestätigung.
 
+## Kleinere Änderungspakete
+
+Ab Client 1.0.101 kann Oryven ein optionales Änderungspaket für den direkten Vorgänger verwenden. Unveränderte Programmdateien werden vor der Verwendung anhand ihrer Größe und SHA-256 geprüft; die Installation erhält nochmals ein vollständiges geprüftes Zielverzeichnis. Bei ungeeigneter Ausgangsversion, beschädigten oder fehlenden Dateien und Delta-Downloadfehlern wird automatisch das Vollpaket verwendet. Ein ausdrücklicher Abbruch löst keinen weiteren Download aus. Transaktion, Rücknahme, Startbestätigung und Profile bleiben erhalten.
+
+Die Fähigkeit muss zunächst mit einem vollständigen Browser-Update installiert werden. Ältere Clients verwenden weiterhin das Vollpaket; erst spätere Updates können auf einem entsprechend ausgestatteten Client kleiner geladen werden. Der eigenständig startbare Updater bleibt auch im Änderungspaket enthalten. Das optionale Feld `Delta` im Manifest enthält Ausgangsversion, Dateiname, Größe und SHA-256; die bisherigen Vollpaketangaben bleiben unverändert nutzbar.
+
 ## Dateien
 
 | Datei | Zweck |
 |---|---|
 | `Oryven-Update.exe` | Reines internes Update einer vorhandenen nativen Oryven-Installation |
+| `Oryven-Delta-<Ausgangsversion>.exe` | Optionales kleineres Änderungspaket für eine passende Ausgangsversion; Vollpaket bleibt verfügbar |
 | `Oryven-Setup.exe` | Bytegleicher Updater-Alias für den fest erwarteten Downloadnamen des Clients 1.0.85; kein Installer |
 | `oryven-release.json` | Updateversion, Dateinamen, Größe, SHA-256 und Changelog |
 | `releases.private.json` | Leerer alter Feed, damit Velopack-Clients keine ungeeigneten Pakete erhalten |

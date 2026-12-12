@@ -27,6 +27,7 @@ Die native Zahlungs-API `PaymentRequest` bleibt eine Einschränkung der WebView2
 | Datei | Zweck |
 |---|---|
 | `Oryven-Update.exe` | Reines internes Update einer vorhandenen nativen Installation |
+| `Oryven-Delta-<Ausgangsversion>.exe` | Optionales kleineres Änderungspaket für eine passende Ausgangsversion; Vollpaket bleibt verfügbar |
 | `Oryven-Setup.exe` | Bytegleicher Updater-Alias für den festen Downloadnamen des Clients 1.0.85 |
 | `oryven-release.json` | Version, Downloadnamen, Größe, SHA-256 und Changelog |
 | `releases.private.json` | Leerer historischer Feed für alte Velopack-Clients |
