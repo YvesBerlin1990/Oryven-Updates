@@ -18,20 +18,24 @@ Unter **Einstellungen → Über Oryven → Nach Updates suchen** prüfen. „Ins
 
 Ab Client 1.0.101 kann Oryven ein optionales Änderungspaket für den direkten Vorgänger verwenden. Unveränderte Programmdateien werden vor der Verwendung anhand ihrer Größe und SHA-256 geprüft; die Installation erhält nochmals ein vollständiges geprüftes Zielverzeichnis. Bei ungeeigneter Ausgangsversion, beschädigten oder fehlenden Dateien und Delta-Downloadfehlern wird automatisch das Vollpaket verwendet. Ein ausdrücklicher Abbruch löst keinen weiteren Download aus. Transaktion, Rücknahme, Startbestätigung und Profile bleiben erhalten.
 
-Die Fähigkeit muss zunächst mit einem vollständigen Browser-Update installiert werden. Ältere Clients verwenden weiterhin das Vollpaket; erst spätere Updates können auf einem entsprechend ausgestatteten Client kleiner geladen werden. Der eigenständig startbare Updater bleibt auch im Änderungspaket enthalten. Das optionale Feld `Delta` im Manifest enthält Ausgangsversion, Dateiname, Größe und SHA-256; die bisherigen Vollpaketangaben bleiben unverändert nutzbar.
+Seit 1.0.125 kann Oryven den bereits installierten Updater erneut verwenden. Stimmt sein SHA-256-Wert mit dem erwarteten Wert im Manifest überein, genügt bei einem passenden Update ein Datenpaket mit geänderten Blöcken oder Dateien. Bei geändertem Updater kann ein ausführbares Änderungspaket angeboten werden. Oryven prüft das rekonstruierte Zielverzeichnis vor der Aktivierung.
+
+Für den [manuellen Start](../README.md#oryven-aktualisieren) prüft Oryven-Aktualisieren.exe die vorhandene Installation und lädt das passende Paket. Vor dem Bestätigen alle Oryven-Fenster und Website-Apps schließen.
 
 ## Dateien
 
 | Datei | Zweck |
 |---|---|
 | `Oryven-Update.exe` | Reines internes Update einer vorhandenen nativen Oryven-Installation |
-| `Oryven-Delta-<Ausgangsversion>.exe` | Optionales kleineres Änderungspaket für eine passende Ausgangsversion; Vollpaket bleibt verfügbar |
+| `Oryven-Aktualisieren.exe` | Manueller Start für eine bereits vorhandene Installation |
+| `Oryven-Delta-<Ausgangsversion>.orydelta` | Datenpaket für eine passende Vorgängerversion mit identischem lokalem Updater |
+| `Oryven-Delta-<Ausgangsversion>.exe` | Änderungspaket mit ausführbarem Updater für ältere Clients oder bei geändertem Updater |
 | `Oryven-Setup.exe` | Bytegleicher Updater-Alias für den fest erwarteten Downloadnamen des Clients 1.0.85; kein Installer |
 | `oryven-release.json` | Updateversion, Dateinamen, Größe, SHA-256 und Changelog |
 | `releases.private.json` | Leerer alter Feed, damit Velopack-Clients keine ungeeigneten Pakete erhalten |
 | `source-<Version>.json` | Tatsächlicher privater Quellcommit, Inhaltsfingerabdruck, Baukonfiguration und Paketprüfsummen |
 
-Der Client 1.0.85 akzeptiert nur den früheren festen Dateinamen. Beide EXE-Dateien sind deshalb identisch; `PreferredFileName` lässt neue Clients direkt die Update-EXE beziehen. Es werden kein WebView2-Bootstrapper und kein Installationsassistent mitgeliefert. Ersteinrichtung, Reparatur und Profilumzug werden abgewiesen. Vorhandener Starter, Profile und Datenpfade bleiben erhalten.
+Der Client 1.0.85 akzeptiert nur den früheren festen Dateinamen. `Oryven-Setup.exe` und `Oryven-Update.exe` sind deshalb identisch. `PreferredFileName` lässt neue Clients direkt die Update-EXE beziehen. Es werden kein WebView2-Bootstrapper und kein Installationsassistent mitgeliefert. Ersteinrichtung, Reparatur und Profilumzug werden abgewiesen. Vorhandener Starter, Profile und Datenpfade bleiben erhalten.
 
 Die bewusst unsignierte Ausgabe braucht kein privates Codesignaturzertifikat. HTTPS und SHA-256 ersetzen keine unabhängige Herausgebersignatur. Windows-Sicherheitsrichtlinien werden nicht verändert.
 

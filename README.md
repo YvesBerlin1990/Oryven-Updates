@@ -1,24 +1,44 @@
-# Oryven Updates
+# Oryven für Windows 11
 
-Öffentlicher Updatekanal für den privaten Windows-11-Browser Oryven. Updates und Versionshinweise funktionieren ohne GitHub-Konto; Quellcode und Meldearchiv bleiben privat.
+[![Aktuelle Version](https://img.shields.io/github/v/release/YvesBerlin1990/Oryven-Updates?label=Oryven)](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest) · [Versionshinweise](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest) · [Ansichten](#einblicke-in-oryven) · [Technische Details](docs/UPDATEKANAL.md)
 
-Die aktuelle Version und ihre Änderungen stehen im [jeweils neuesten Release](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest). Diese Kanalbeschreibung gilt versionsübergreifend.
+Oryven trennt Favoriten, Anmeldungen und Scripts nach Profil. Du kannst häufig genutzte Websites als eigene Fenster öffnen und mit Orvonkey anpassen.
+
+![Startseite mit Schnellzugriffen und zuletzt besuchten Seiten](docs/screenshots/1.0.129/startseite.png)
 
 ## Oryven aktualisieren
 
-Voraussetzung ist eine bereits auf das native EXE-System umgestellte Installation **ab 1.0.85**, Windows 11 x64 und die vorhandene Microsoft WebView2 Evergreen Runtime. Seit **1.0.86** laufen reguläre Aktualisierungen ausschließlich über die interne Oryven-Updatefunktion:
+**Für eine vorhandene Oryven-Installation ab 1.0.85** auf Windows 11 x64 mit Microsoft WebView2 Evergreen. Der Download ist ohne GitHub-Konto möglich.
 
-1. In Oryven **Einstellungen → Über Oryven → Nach Updates suchen** öffnen.
-2. Versionshinweise lesen und das Update herunterladen.
-3. **Installieren und neu starten** oder die Installation beim Beenden wählen. Danach zeigt Oryven die angebotene neue Version an.
+1. Öffne **Einstellungen → Über Oryven → Nach Updates suchen**.
+2. Lies die Versionshinweise und starte den Download.
+3. Wähle **Installieren und neu starten** oder die Installation beim Beenden. Bis einschließlich 1.0.97 schließt du die Website-Apps vorher selbst.
 
-**Beim Übergang von 1.0.97 oder älter noch Website-Apps manuell schließen.** Die neue automatische Schließfunktion steht erst im aktualisierten Browser ab 1.0.98 für dessen folgende Updates zur Verfügung.
+Du möchtest das Update manuell starten? Lade [Oryven-Aktualisieren.exe](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest/download/Oryven-Aktualisieren.exe) und schließe vor der Bestätigung alle Oryven-Fenster und Website-Apps. Für eine Erstinstallation eignet sich keine der Dateien in diesem Kanal.
 
-Profile, Einstellungen, Lesezeichen, Passwörter, Scripts und Websiteanmeldungen bleiben erhalten. Es gibt keine erneute Einrichtung und keinen zweiten Profilumzug.
+Profile, Einstellungen, Lesezeichen, Passwörter, Scripts und Websiteanmeldungen bleiben beim Update erhalten.
 
-[Aktueller Release und Changelog](https://github.com/YvesBerlin1990/Oryven-Updates/releases/latest) · [Updatevertrag](docs/UPDATEKANAL.md)
+## Einblicke in Oryven
 
-Versionsbezogene Änderungen werden bei der Veröffentlichung direkt im Release hinterlegt. Historische Versionshinweise im Verzeichnis `docs` bleiben erhalten.
+Die Aufnahmen zeigen Oryven 1.0.129 mit Beispieldaten. Klicke auf ein Bild für die volle Größe.
+
+### Verbindung und Websiteberechtigungen
+
+Öffne das Symbol neben der Adresse, um Verschlüsselung, Zertifikat und Zugriffe zu prüfen. „Dieses Mal“ gilt bis zum Neuladen oder Verlassen der Seite. „Immer erlauben“ merkt sich Oryven für die Website im normalen Profil, auch in ihrer Website-App. Damit können weitere Nachrichten ohne erneute Freigabe ankommen. Bei privaten Tabs und fremden eingebetteten Websites endet „Immer“ mit dem Tab.
+
+| Verbindungsdetails | Zugriff erlauben oder blockieren |
+| --- | --- |
+| ![HTTPS mit Zertifikatsangaben](docs/screenshots/1.0.129/websiteinformationen.png) | ![Vier Antworten für eine Standortanfrage](docs/screenshots/1.0.129/websiteberechtigung.png) |
+
+### Orvonkey und Browserfunktionen
+
+![Scriptübersicht im dunklen Design](docs/screenshots/1.0.129/orvonkey.png)
+
+| [Favoriten](docs/screenshots/1.0.129/favoriten.png) | [Einstellungen](docs/screenshots/1.0.129/einstellungen.png) |
+| --- | --- |
+| ![Favoritenleiste und Ordner](docs/screenshots/1.0.129/favoriten.png) | ![Startseite und Profil](docs/screenshots/1.0.129/einstellungen.png) |
+
+[Startseite anpassen](docs/screenshots/1.0.129/anpassen.png) · [Funktionen](docs/screenshots/1.0.129/funktionen.png) · [Hilfe](docs/screenshots/1.0.129/hilfe.png) · [Erweiterungen](docs/screenshots/1.0.129/erweiterungen.png) · [Katalog](docs/screenshots/1.0.129/katalog.png) · [Orvonkey-Menü](docs/screenshots/1.0.129/schnellmenue.png) · [Scripteditor](docs/screenshots/1.0.129/orvonkey-editor.png) · [Script-Einstellungen](docs/screenshots/1.0.129/orvonkey-settings.png)
 
 Die native Zahlungs-API `PaymentRequest` bleibt eine Einschränkung der WebView2-Plattform. Die Versionshinweise bestätigen keine allgemeine Unterstützung sämtlicher Händler-Checkouts.
 
@@ -27,7 +47,9 @@ Die native Zahlungs-API `PaymentRequest` bleibt eine Einschränkung der WebView2
 | Datei | Zweck |
 |---|---|
 | `Oryven-Update.exe` | Reines internes Update einer vorhandenen nativen Installation |
-| `Oryven-Delta-<Ausgangsversion>.exe` | Optionales kleineres Änderungspaket für eine passende Ausgangsversion; Vollpaket bleibt verfügbar |
+| `Oryven-Aktualisieren.exe` | Manueller Start für eine bereits vorhandene Installation |
+| `Oryven-Delta-<Ausgangsversion>.orydelta` | Datenpaket für eine passende Vorgängerversion mit identischem lokalem Updater |
+| `Oryven-Delta-<Ausgangsversion>.exe` | Änderungspaket mit ausführbarem Updater für ältere Clients oder bei geändertem Updater |
 | `Oryven-Setup.exe` | Bytegleicher Updater-Alias für den festen Downloadnamen des Clients 1.0.85 |
 | `oryven-release.json` | Version, Downloadnamen, Größe, SHA-256 und Changelog |
 | `releases.private.json` | Leerer historischer Feed für alte Velopack-Clients |
@@ -35,7 +57,7 @@ Die native Zahlungs-API `PaymentRequest` bleibt eine Einschränkung der WebView2
 
 **Der aktuelle Download namens Oryven-Setup.exe ist kein Erstinstaller.** Neue Clients verwenden direkt Oryven-Update.exe. Der Updater enthält keinen Einrichtungsassistenten oder WebView2-Bootstrapper. Alte Velopack-Clients bis 1.0.84 erhalten darüber keine nachträgliche automatische Systemumstellung. Frühere originale Releases und Downloads bleiben als historische Stände erhalten.
 
-Paketgröße, SHA-256, Version und eingebettete Dateien werden geprüft. Frühere Programmdateien bleiben bis zum bestätigten Neustart verfügbar. Die EXE ist bewusst unsigniert; HTTPS und Hashprüfung ersetzen keine unabhängige Herausgebersignatur.
+Paketgröße, SHA-256, Version und eingebettete Dateien werden geprüft. Frühere Programmdateien bleiben bis zum bestätigten Neustart verfügbar. Die ausführbaren Dateien sind unsigniert. HTTPS und Hashprüfung ersetzen keine unabhängige Herausgebersignatur.
 
 ## Zugehörige Repositories
 
