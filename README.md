@@ -30,9 +30,11 @@ Die Aufnahmen zeigen Oryven 1.0.129 mit Beispieldaten. Klicke auf ein Bild für 
 | --- | --- |
 | ![HTTPS mit Zertifikatsangaben](docs/screenshots/1.0.129/websiteinformationen.png) | ![Vier Antworten für eine Standortanfrage](docs/screenshots/1.0.129/websiteberechtigung.png) |
 
-### Orvonkey und Browserfunktionen
+### Orvonkey 1.1 und Browserfunktionen
 
-![Scriptübersicht im dunklen Design](docs/screenshots/1.0.129/orvonkey.png)
+Sortiere die Tabelle über die Spaltenköpfe. In den [Scriptdetails](docs/screenshots/1.0.129/orvonkey-details.png) siehst du die betroffenen Websites und die erlaubten Zugriffe. Der Editor bleibt als Reiter geöffnet, während du zur Übersicht oder zu den Einstellungen wechselst.
+
+![Scripttabelle mit Statusfiltern und sortierbaren Spalten](docs/screenshots/1.0.129/orvonkey.png)
 
 | [Favoriten](docs/screenshots/1.0.129/favoriten.png) | [Einstellungen](docs/screenshots/1.0.129/einstellungen.png) |
 | --- | --- |
